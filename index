@@ -1,0 +1,234 @@
+
+
+
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="theme-color" content="#080d19">
+
+  <meta name="description" content="NEXORA Technologies - Global Intelligence Platform">
+
+  <title>NEXORA Technologies | Global Intelligence</title>
+
+  <link rel="stylesheet" href="/styles.css">
+
+</head>
+
+<body>
+
+  <div class="background-glow"></div>
+
+  <header class="topbar">
+
+    <a class="brand" href="/">
+
+      <span class="brand-symbol">N</span>
+
+      <span>
+
+        <strong>NEXORA</strong>
+
+        <small>TECHNOLOGIES</small>
+
+      </span>
+
+    </a>
+
+    <div class="header-actions">
+
+      <button id="languageBtn" class="language-btn">English</button>
+
+      <span class="private-label" data-i18n="private">منصة خاصة</span>
+
+    </div>
+
+  </header>
+
+  <main>
+
+    <section id="loginView" class="login-section">
+
+      <div class="login-card">
+
+        <div class="eyebrow">GLOBAL INTELLIGENCE PLATFORM</div>
+
+        <div class="login-logo">N</div>
+
+        <h1 data-i18n="welcome">مرحباً بك في NEXORA</h1>
+
+        <p class="muted" data-i18n="loginSubtitle">
+
+          بوابة الدخول الآمنة لمنصة المعلومات والتحليلات العالمية
+
+        </p>
+
+        <form id="loginForm">
+
+          <label for="username" data-i18n="username">اسم المستخدم</label>
+
+          <input id="username" name="username" autocomplete="username"
+
+                 required placeholder="Username">
+
+          <label for="password" data-i18n="password">كلمة المرور</label>
+
+          <input id="password" name="password" type="password"
+
+                 autocomplete="current-password" required
+
+                 placeholder="Password">
+
+          <button class="primary-btn" type="submit" data-i18n="signIn">
+
+            تسجيل الدخول
+
+          </button>
+
+          <p id="loginMessage" class="message" role="status"></p>
+
+        </form>
+
+        <div class="security-note">
+
+          <span class="status-dot"></span>
+
+          <span data-i18n="secure">اتصال آمن ومخصص للمستخدمين المصرح لهم</span>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="dashboardView" class="dashboard hidden">
+
+      <div class="welcome-row">
+
+        <div>
+
+          <div class="eyebrow" data-i18n="controlCenter">مركز المعلومات العالمي</div>
+
+          <h1 data-i18n="dashboardTitle">لوحة القيادة الرئيسية</h1>
+
+          <p class="muted">
+
+            <span data-i18n="signedInAs">تم تسجيل الدخول باسم</span>
+
+            <strong id="currentUser">—</strong>
+
+          </p>
+
+        </div>
+
+        <button id="logoutBtn" class="logout-btn" data-i18n="logout">
+
+          تسجيل الخروج
+
+        </button>
+
+      </div>
+
+      <div class="hero-panel">
+
+        <div>
+
+          <span class="eyebrow">NEXORA CORE</span>
+
+          <h2 data-i18n="heroTitle">ذكاء عالمي. رؤية أوسع.</h2>
+
+          <p data-i18n="heroText">
+
+            بنية مركزية لإدارة المعلومات والبيانات والتحليلات العالمية.
+
+          </p>
+
+        </div>
+
+        <div class="hero-mark">N</div>
+
+      </div>
+
+      <div class="section-heading">
+
+        <h2 data-i18n="systems">الأنظمة الرئيسية</h2>
+
+        <span data-i18n="phaseOne">المرحلة التأسيسية</span>
+
+      </div>
+
+      <div class="system-grid">
+
+        <article class="system-card">
+
+          <span class="card-icon">◈</span>
+
+          <h3 data-i18n="markets">الأسواق العالمية</h3>
+
+          <p data-i18n="marketsText">بيانات الأسواق والأصول الرقمية</p>
+
+          <span class="coming-soon" data-i18n="development">قيد التطوير</span>
+
+        </article>
+
+        <article class="system-card">
+
+          <span class="card-icon">⌁</span>
+
+          <h3 data-i18n="analytics">التحليلات الذكية</h3>
+
+          <p data-i18n="analyticsText">مؤشرات وتحليلات فنية متقدمة</p>
+
+          <span class="coming-soon" data-i18n="development">قيد التطوير</span>
+
+        </article>
+
+        <article class="system-card">
+
+          <span class="card-icon">◎</span>
+
+          <h3 data-i18n="intelligence">المعلومات العالمية</h3>
+
+          <p data-i18n="intelligenceText">مركز البيانات والأخبار العالمية</p>
+
+          <span class="coming-soon" data-i18n="development">قيد التطوير</span>
+
+        </article>
+
+        <article class="system-card">
+
+          <span class="card-icon">⌘</span>
+
+          <h3 data-i18n="administration">إدارة المنصة</h3>
+
+          <p data-i18n="administrationText">إدارة النظام والصلاحيات والأمان</p>
+
+          <span class="coming-soon" data-i18n="active">النظام الأساسي</span>
+
+        </article>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+
+    <span>© 2026 NEXORA Technologies</span>
+
+    <span>GLOBAL INTELLIGENCE PLATFORM</span>
+
+  </footer>
+
+  <script src="/app.js" defer></script>
+
+</body>
+
+</html>
